@@ -71,3 +71,8 @@ Se utilizarán Maven Surefire y JaCoCo para la ejecución de las pruebas y la ob
 - Pull Request de integración: pendiente de enlace.
 
 Estado: pendiente de realización por la pareja responsable.
+
+## Pruebas y documentación
+
+- [Resultados del testing](Resultados-del-testing)
+- [Memoria del trabajo teórico](https://github.com/cristinarodriguez06/ISO2-2026-Grupo3C1.03-Testing-P2/blob/develop/docs/pruebas/ISOFT2-2026-Grupo3C1.03-Testing-P2.pdf)
