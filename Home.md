@@ -16,10 +16,11 @@ El proyecto consiste en una aplicación desarrollada en Java que determina el ti
 - Adriana Rodríguez Delgado.
 
 ### Paso 2. Diseño teórico de los casos de prueba
-- Pareja del P1 (completar nombres y apellidos).
-
+- Lucia Villoldo Jiménez.
+- Celia Zarcero de la morena
 ### Paso 3. Implementación de las pruebas de laboratorio
-- Pareja del P3 (completar nombres y apellidos).
+- Cristina Rodríguez Sánchez Gil.
+- Ana Navamuel Hazas
 
 ## 3. Paso 1 – Implementación del programa
 
