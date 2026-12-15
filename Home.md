@@ -47,10 +47,8 @@ El documento teórico recoge los diez apartados correspondientes al diseño de c
 
 Se incluye un fichero CSV complementario con los casos de prueba y sus resultados esperados.
 
-- Documento PDF: pendiente de incorporar el enlace definitivo.
-- Fichero CSV: pendiente de incorporar el enlace definitivo.
-
-Estado: pendiente de revisión y finalización por la pareja responsable.
+- Documento PDF: (https://github.com/cristinarodriguez06/ISO2-2026-Grupo3C1.03-Testing-P2/blob/develop/docs/pruebas/ISOFT2-2026-Grupo3C1.03-Testing-P2.pdf)
+- Fichero CSV:(https://github.com/cristinarodriguez06/ISO2-2026-Grupo3C1.03-Testing-P2/blob/develop/docs/pruebas/P2-casos-de-prueba.csv)
 
 ## 5. Paso 3 – Implementación de las pruebas de laboratorio
 
